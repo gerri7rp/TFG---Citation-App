@@ -13,11 +13,6 @@ Citation Network Explorer is a research-oriented dashboard for exploring relatio
 - Analyze node centrality with graph algorithms.
 - Inspect interactive graph visualizations.
 
-## Demo
-
-Watch a short demonstration of Citation Network Explorer in use. Click the preview below to open the MP4 video:
-
-[Open or download the demo video](assets/demo/citation-network-explorer-demo.mp4)
 
 ## Application Preview
 
@@ -58,6 +53,13 @@ Detect and inspect groups of closely connected articles or authors using communi
 Calculate node importance using centrality algorithms such as PageRank. Node size reflects its centrality, while zooming, panning, and rearranging the graph help users inspect influential articles or authors and their surrounding connections in detail.
 
 ![Node centrality analysis](assets/screenshots/node-centrality.png)
+
+
+## Demo
+
+Watch a short demonstration of Citation Network Explorer in use. Click the preview below to open the MP4 video:
+
+[Open or download the demo video](assets/demo/citation-network-explorer-demo.mp4)
 
 ## Project Structure
 
