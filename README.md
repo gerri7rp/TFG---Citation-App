@@ -17,8 +17,6 @@ Citation Network Explorer is a research-oriented dashboard for exploring relatio
 
 Watch a short demonstration of Citation Network Explorer in use. Click the preview below to open the MP4 video:
 
-[![Watch the Citation Network Explorer demo](assets/screenshots/main-menu.png)](assets/demo/citation-network-explorer-demo.mp4)
-
 [Open or download the demo video](assets/demo/citation-network-explorer-demo.mp4)
 
 ## Application Preview
